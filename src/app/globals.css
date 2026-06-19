@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --gnd-orange: #f39253;
+  --gnd-brown: #532418;
+  --gnd-cream: #f8f3ef;
+  --gnd-ink: #22130d;
+  --gnd-sand: #ead9cf;
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-marcellus);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--gnd-cream);
+  color: var(--gnd-ink);
+  font-family: var(--font-sans), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+}
+
+.font-display {
+  font-family: var(--font-display), serif;
+}
+
+::selection {
+  background: var(--gnd-orange);
+  color: white;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(14px);
+}
+
+.section-shell {
+  max-width: 1180px;
+  margin-inline: auto;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
